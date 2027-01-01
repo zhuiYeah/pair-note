@@ -1,0 +1,39 @@
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {
+  margin:0; color:#182949; background:#f2f6fc;
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+main {margin:0 auto; max-width:490px; padding:clamp(20px,6vh,70px) 16px 32px}
+header,.row {display:flex; align-items:center; gap:10px; justify-content:space-between}
+header {padding:0 4px; margin-bottom:24px}
+h1,h2,p {margin:0}
+h1 {font-size:25px; font-weight:700; letter-spacing:.04em; margin-right:auto}
+h2 {font-size:19px; line-height:1.45}
+#state {font-size:14px; color:#57657f; display:flex; align-items:center; gap:6px}
+#state::before {content:""; width:8px; height:8px; border-radius:100%; background:currentColor}
+#state.good {color:#08765b}
+section {background:#fff; border-radius:22px; padding:22px; box-shadow:0 5px 24px #23416609}
+p {color:#53647e; margin-top:8px; font-size:15px}
+label {display:block; font-weight:600}
+.guide {padding:16px; margin:20px 0; border-radius:14px; background:#eff5ff; overflow-wrap:anywhere}
+.guide p,.hint {font-size:14px}
+button,a {color:#244ebc; font:inherit; font-weight:600; cursor:pointer; touch-action:manipulation}
+button {background:none; border:none; min-height:44px; padding:0 3px}
+button:disabled {opacity:.56; cursor:default}
+button.primary {width:100%; background:#315bcb; color:white; margin-top:14px; border-radius:13px; min-height:50px}
+button.primary:active {background:#2147ad}
+input,textarea {width:100%; font:inherit; padding:12px 14px; display:block; border:1px solid #cad5e6; border-radius:12px; margin-top:8px; color:inherit; background:#fcfdff}
+input:focus,textarea:focus {outline:2px solid #315bcb; outline-offset:1px}
+textarea {resize:vertical; min-height:106px}
+.latest {padding-top:12px; margin-bottom:16px; background:#203c78; color:white}
+.latest h2,.latest button {font-size:15px; color:#e0eaff}
+#message {font-size:22px; line-height:1.5; margin:12px 0 20px; overflow-wrap:anywhere; white-space:pre-wrap}
+#stamp {font-size:14px; color:#c9d9ff}
+#length,.footer,.hint {color:#5a6b84; font-size:14px}
+.footer {margin:6px 4px 0; flex-wrap:wrap}
+.hint {margin-top:12px}
+#board .hint {margin:0 4px}
+#feedback {margin:12px 4px; font-size:15px; color:#08765b; overflow-wrap:anywhere}
+#feedback.bad {color:#af331b}
+@media(max-width:365px){section{padding:16px}.guide{padding:12px}.footer{gap:3px}}
